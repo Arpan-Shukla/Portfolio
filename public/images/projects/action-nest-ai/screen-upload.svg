@@ -1,0 +1,47 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="640" rx="24" fill="#FAFAFA"/>
+  <rect x="28" y="28" width="844" height="584" rx="20" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="64" y="88" fill="#18181B" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Multi-Format Ingestion Pipeline</text>
+  <text x="64" y="116" fill="#52525B" font-family="system-ui, sans-serif" font-size="15">Every input is parsed or downscaled locally before Gemini analysis</text>
+
+  <!-- Grid of 6 Input Cards -->
+  <rect x="64" y="152" width="246" height="148" rx="18" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="86" y="190" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">01 · PDF</text>
+  <text x="86" y="220" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">PDF Documents</text>
+  <text x="86" y="250" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Local extraction using</text>
+  <text x="86" y="270" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">pdfbox-android</text>
+
+  <rect x="327" y="152" width="246" height="148" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="349" y="190" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">02 · DOCX</text>
+  <text x="349" y="220" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Word Files</text>
+  <text x="349" y="250" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Streaming XML parse via</text>
+  <text x="349" y="270" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">ZipInputStream + XmlPull</text>
+
+  <rect x="590" y="152" width="246" height="148" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="612" y="190" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">03 · WEB</text>
+  <text x="612" y="220" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Web Links</text>
+  <text x="612" y="250" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Article scraping with</text>
+  <text x="612" y="270" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Jsoup ad/nav stripping</text>
+
+  <rect x="64" y="320" width="246" height="148" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="86" y="358" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">04 · IMAGE</text>
+  <text x="86" y="388" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Photos &amp; Scans</text>
+  <text x="86" y="418" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Optimized bitmap sizing</text>
+  <text x="86" y="438" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">for multimodal vision</text>
+
+  <rect x="327" y="320" width="246" height="148" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="349" y="358" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">05 · VIDEO</text>
+  <text x="349" y="388" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Video Clips</text>
+  <text x="349" y="418" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Keyframe sampling via</text>
+  <text x="349" y="438" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">MediaMetadataRetriever</text>
+
+  <rect x="590" y="320" width="246" height="148" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="612" y="358" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">06 · TEXT</text>
+  <text x="612" y="388" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Raw Notes</text>
+  <text x="612" y="418" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Direct paste or .txt file</text>
+  <text x="612" y="438" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">saved into vault_files</text>
+
+  <!-- Bottom Action Strip -->
+  <rect x="64" y="498" width="772" height="72" rx="18" fill="#18181B"/>
+  <text x="94" y="540" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="600">FileVaultManager → Sandboxed Internal Storage (filesDir/vault_files)</text>
+</svg>

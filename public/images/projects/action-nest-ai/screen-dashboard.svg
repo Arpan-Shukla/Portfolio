@@ -1,0 +1,47 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="640" rx="24" fill="#FAFAFA"/>
+  <rect x="28" y="28" width="844" height="584" rx="20" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="60" y="60" width="780" height="56" rx="16" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <circle cx="92" cy="88" r="12" fill="#F97316"/>
+  <text x="118" y="94" fill="#18181B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Action Nest AI · Vault Dashboard</text>
+  <rect x="660" y="72" width="160" height="32" rx="16" fill="#18181B"/>
+  <text x="740" y="93" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">+ New Analysis</text>
+
+  <!-- Search Bar -->
+  <rect x="60" y="138" width="780" height="46" rx="14" fill="#F4F4F5"/>
+  <text x="84" y="166" fill="#71717A" font-family="system-ui, sans-serif" font-size="14">Search stored files, summaries, entities, or deadlines...</text>
+
+  <!-- Stats Strip -->
+  <rect x="60" y="206" width="246" height="92" rx="18" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="84" y="242" fill="#EA580C" font-family="system-ui, sans-serif" font-size="13" font-weight="700">VAULT STORAGE</text>
+  <text x="84" y="274" fill="#18181B" font-family="system-ui, sans-serif" font-size="22" font-weight="700">On-Device Room DB</text>
+
+  <rect x="327" y="206" width="246" height="92" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="351" y="242" fill="#71717A" font-family="system-ui, sans-serif" font-size="13" font-weight="700">SUPPORTED INPUTS</text>
+  <text x="351" y="274" fill="#18181B" font-family="system-ui, sans-serif" font-size="22" font-weight="700">6 File &amp; Link Types</text>
+
+  <rect x="594" y="206" width="246" height="92" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="618" y="242" fill="#71717A" font-family="system-ui, sans-serif" font-size="13" font-weight="700">REMINDERS</text>
+  <text x="618" y="274" fill="#18181B" font-family="system-ui, sans-serif" font-size="22" font-weight="700">AlarmManager Sync</text>
+
+  <!-- Document List Rows -->
+  <rect x="60" y="324" width="780" height="76" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="82" y="344" width="44" height="36" rx="10" fill="#FFF7ED"/>
+  <text x="104" y="367" text-anchor="middle" fill="#EA580C" font-family="system-ui, sans-serif" font-size="12" font-weight="700">PDF</text>
+  <text x="144" y="358" fill="#18181B" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Project Specification &amp; Deliverables</text>
+  <text x="144" y="380" fill="#71717A" font-family="system-ui, sans-serif" font-size="13">Extracted summary • 4 action items • 2 deadlines</text>
+  <rect x="720" y="348" width="96" height="28" rx="14" fill="#FFF7ED"/>
+  <text x="768" y="366" text-anchor="middle" fill="#EA580C" font-family="system-ui, sans-serif" font-size="12" font-weight="600">HIGH</text>
+
+  <rect x="60" y="416" width="780" height="76" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="82" y="436" width="44" height="36" rx="10" fill="#F4F4F5"/>
+  <text x="104" y="459" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="700">URL</text>
+  <text x="144" y="450" fill="#18181B" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Scraped Web Documentation Article</text>
+  <text x="144" y="472" fill="#71717A" font-family="system-ui, sans-serif" font-size="13">Jsoup clean parse • Key entities tagged</text>
+
+  <rect x="60" y="508" width="780" height="76" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="82" y="528" width="44" height="36" rx="10" fill="#F4F4F5"/>
+  <text x="104" y="551" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="700">IMG</text>
+  <text x="144" y="542" fill="#18181B" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Whiteboard Lecture Notes Capture</text>
+  <text x="144" y="564" fill="#71717A" font-family="system-ui, sans-serif" font-size="13">Downscaled multimodal vision • Checklist ready</text>
+</svg>

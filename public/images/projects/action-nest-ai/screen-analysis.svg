@@ -1,0 +1,60 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="640" rx="24" fill="#FAFAFA"/>
+  <rect x="28" y="28" width="844" height="584" rx="20" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="64" y="88" fill="#18181B" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Structured AI Analysis &amp; Translation</text>
+  <rect x="64" y="112" width="108" height="28" rx="14" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="118" y="131" text-anchor="middle" fill="#EA580C" font-family="system-ui, sans-serif" font-size="12" font-weight="700">ORIGINAL</text>
+  <rect x="184" y="112" width="90" height="28" rx="14" fill="#F4F4F5"/>
+  <text x="229" y="131" text-anchor="middle" fill="#52525B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Hindi</text>
+  <rect x="284" y="112" width="96" height="28" rx="14" fill="#F4F4F5"/>
+  <text x="332" y="131" text-anchor="middle" fill="#52525B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Spanish</text>
+  <rect x="390" y="112" width="112" height="28" rx="14" fill="#F4F4F5"/>
+  <text x="446" y="131" text-anchor="middle" fill="#52525B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Japanese +4</text>
+
+  <!-- Left Summary + Checklist -->
+  <rect x="64" y="164" width="430" height="190" rx="18" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="88" y="198" fill="#EA580C" font-family="system-ui, sans-serif" font-size="13" font-weight="700">OVERVIEW SUMMARY</text>
+  <rect x="88" y="216" width="376" height="12" rx="6" fill="#18181B" fill-opacity="0.8"/>
+  <rect x="88" y="238" width="346" height="12" rx="6" fill="#52525B" fill-opacity="0.45"/>
+  <rect x="88" y="260" width="318" height="12" rx="6" fill="#52525B" fill-opacity="0.45"/>
+  <text x="88" y="308" fill="#18181B" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Cached in Room (translation_cache)</text>
+
+  <rect x="64" y="372" width="430" height="204" rx="18" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="88" y="406" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Interactive Action Checklist</text>
+  <rect x="88" y="426" width="382" height="38" rx="10" fill="#FAFAFA"/>
+  <rect x="102" y="438" width="14" height="14" rx="4" fill="#F97316"/>
+  <text x="128" y="450" fill="#18181B" font-family="system-ui, sans-serif" font-size="13">Review extracted task priority</text>
+
+  <rect x="88" y="474" width="382" height="38" rx="10" fill="#FAFAFA"/>
+  <rect x="102" y="486" width="14" height="14" rx="4" stroke="#F97316" stroke-width="2"/>
+  <text x="128" y="498" fill="#18181B" font-family="system-ui, sans-serif" font-size="13">Schedule deadline notification</text>
+
+  <rect x="88" y="522" width="382" height="38" rx="10" fill="#FAFAFA"/>
+  <rect x="102" y="534" width="14" height="14" rx="4" stroke="#F97316" stroke-width="2"/>
+  <text x="128" y="546" fill="#18181B" font-family="system-ui, sans-serif" font-size="13">Verify detected entities &amp; amounts</text>
+
+  <!-- Right Entities + Timelines -->
+  <rect x="514" y="164" width="322" height="164" rx="18" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="538" y="198" fill="#EA580C" font-family="system-ui, sans-serif" font-size="13" font-weight="700">DETECTED ENTITIES</text>
+  <rect x="538" y="218" width="96" height="30" rx="15" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="586" y="237" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">People</text>
+  <rect x="644" y="218" width="128" height="30" rx="15" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="708" y="237" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Organizations</text>
+  <rect x="538" y="260" width="108" height="30" rx="15" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="592" y="279" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Amounts</text>
+  <rect x="656" y="260" width="114" height="30" rx="15" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="713" y="279" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Locations</text>
+
+  <rect x="514" y="346" width="322" height="230" rx="18" fill="#18181B"/>
+  <text x="538" y="382" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Urgency Timelines</text>
+  <rect x="538" y="404" width="76" height="24" rx="12" fill="#F97316"/>
+  <text x="576" y="420" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">HIGH</text>
+  <rect x="626" y="404" width="90" height="24" rx="12" fill="#27272A"/>
+  <text x="671" y="420" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="11" font-weight="600">MEDIUM</text>
+  <rect x="726" y="404" width="76" height="24" rx="12" fill="#27272A"/>
+  <text x="764" y="420" text-anchor="middle" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="11" font-weight="600">LOW</text>
+  <text x="538" y="466" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="13">One-tap prompt to schedule</text>
+  <text x="538" y="486" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="13">individual or all deadlines.</text>
+  <rect x="538" y="514" width="274" height="40" rx="20" fill="#FFFFFF"/>
+  <text x="675" y="539" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Set All Reminders</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="640" rx="24" fill="#FAFAFA"/>
+  <rect x="28" y="28" width="844" height="584" rx="20" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <!-- Left: Vault Lock -->
+  <rect x="64" y="68" width="374" height="504" rx="22" fill="#18181B"/>
+  <circle cx="251" cy="174" r="44" fill="#27272A" stroke="#F97316" stroke-width="3"/>
+  <rect x="237" y="168" width="28" height="22" rx="6" fill="#F97316"/>
+  <path d="M243 168V160C243 155.582 246.582 152 251 152C255.418 152 259 155.582 259 160V168" stroke="#F97316" stroke-width="3"/>
+  <text x="251" y="256" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Vault App Lock</text>
+  <text x="251" y="284" text-anchor="middle" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="14">SHA-256 4-Digit PIN + BiometricPrompt</text>
+
+  <!-- PIN dots -->
+  <circle cx="195" cy="340" r="10" fill="#F97316"/>
+  <circle cx="232" cy="340" r="10" fill="#F97316"/>
+  <circle cx="269" cy="340" r="10" fill="#F97316"/>
+  <circle cx="306" cy="340" r="10" fill="#3F3F46"/>
+
+  <rect x="116" y="400" width="270" height="44" rx="22" fill="#FFFFFF"/>
+  <text x="251" y="427" text-anchor="middle" fill="#18181B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Unlock with Fingerprint / Face</text>
+  <text x="251" y="492" text-anchor="middle" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Zero cloud file uploads • Sandboxed</text>
+
+  <!-- Right: Active Reminders -->
+  <rect x="466" y="68" width="370" height="504" rx="22" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="496" y="114" fill="#18181B" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Active Reminders</text>
+  <text x="496" y="140" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">AlarmManager + BootCompletedReceiver</text>
+
+  <rect x="496" y="172" width="310" height="106" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="516" y="192" width="64" height="22" rx="11" fill="#FFF7ED"/>
+  <text x="548" y="207" text-anchor="middle" fill="#EA580C" font-family="system-ui, sans-serif" font-size="11" font-weight="700">HIGH</text>
+  <text x="516" y="236" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Submit Lab Assessment</text>
+  <text x="516" y="258" fill="#71717A" font-family="system-ui, sans-serif" font-size="12">High-priority local notification</text>
+
+  <rect x="496" y="294" width="310" height="106" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="516" y="314" width="76" height="22" rx="11" fill="#F4F4F5"/>
+  <text x="554" y="329" text-anchor="middle" fill="#52525B" font-family="system-ui, sans-serif" font-size="11" font-weight="700">MEDIUM</text>
+  <text x="516" y="358" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Review Scraped Documentation</text>
+  <text x="516" y="380" fill="#71717A" font-family="system-ui, sans-serif" font-size="12">Persists automatically across reboots</text>
+
+  <rect x="496" y="424" width="310" height="118" rx="16" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="516" y="460" fill="#EA580C" font-family="system-ui, sans-serif" font-size="13" font-weight="700">PRIVACY GUARANTEE</text>
+  <text x="516" y="486" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Documents, summaries, and alarms</text>
+  <text x="516" y="506" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">live strictly on your Android device.</text>
+</svg>
